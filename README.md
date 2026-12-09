@@ -16,6 +16,12 @@ An end-to-end retail business intelligence case study analyzing a **21-column Su
 
 ---
 
+## Dashboard Preview
+
+![Superstore Sales Analysis Dashboard](superstore_dashboard.png)
+
+---
+
 ## Key Business Findings
 
 1. **Category Performance:**
