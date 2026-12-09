@@ -1,6 +1,6 @@
 # Sales and Profit Analysis of Superstore Data Using Power BI
 
-**Case Study — GITAM (Deemed to be University)**  
+**Case Study 
 **Author:** Arsheen Khadeeja
 
 ---
