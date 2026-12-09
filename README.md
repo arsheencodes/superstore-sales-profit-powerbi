@@ -1,6 +1,6 @@
 # Sales and Profit Analysis of Superstore Data Using Power BI
 
-**Case Study 
+**Case Study **
 **Author:** Arsheen Khadeeja
 
 ---
